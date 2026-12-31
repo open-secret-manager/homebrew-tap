@@ -3,7 +3,7 @@
 ## Desktop app (macOS, Apple Silicon)
 
 ```sh
-brew install --cask tksuns12/tap/open-secret-manager
+brew install --cask open-secret-manager/tap/open-secret-manager
 ```
 
 Upgrade:
@@ -19,7 +19,7 @@ brew upgrade --cask open-secret-manager
 ## CLI (`osm-cli`, macOS & Linux)
 
 ```sh
-brew install tksuns12/tap/osm-cli
+brew install open-secret-manager/tap/osm-cli
 ```
 
 Upgrade:
@@ -35,11 +35,11 @@ Includes `bash`, `zsh`, and `fish` shell completions.
 With Homebrew:
 
 ```sh
-brew install tksuns12/tap/osm-relay
+brew install open-secret-manager/tap/osm-relay
 ```
 
 With Zerobrew (`zb`):
 
 ```sh
-zb install --build-from-source tksuns12/tap/osm-relay
+zb install --build-from-source open-secret-manager/tap/osm-relay
 ```
